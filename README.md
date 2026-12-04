@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This repository has moved to [tangled.org/samantha.wiki/pds](https://tangled.org/samantha.wiki/pds).**
+> This GitHub copy is archived and no longer updated.
+
 # Dockerized PDS
 
 This fork follows [bluesky-social/pds](https://github.com/bluesky-social/pds)
